@@ -1,6 +1,3 @@
-# Questions
-* What are the LDFLAGS?
-
 # Useful commands
 ## Connecting to SuperMUC
 You need to be connected to an authorized computer first, like lxhalle.in.tum.de. In order to avoid multiple connection steps, you may set an ssh tunnel:
@@ -10,3 +7,6 @@ Use the -Y flag when you want to use a software with GUI. Then, you may connect 
 You may copy files with scp in this way:
 `scp -P 2233 file <SuperMUC login>@localhost:~/path/`
 
+# Questions
+* What are the LDFLAGS?
+* Shall we use the job class "micro"?
