@@ -13,6 +13,6 @@ You may copy files with scp in this way:
 `scp -P 2233 file <SuperMUC login>@localhost:~/path/`
 
 ## Running jobs
-Submit jobs: `llsubmit jobscript.ll'
+Submit jobs: `llsubmit jobscript.ll`
 
 Check your user's queue: `llu`
