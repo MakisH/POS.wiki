@@ -6,7 +6,3 @@ Use the -Y flag when you want to use a software with GUI. Then, you may connect 
 `ssh <SuperMUC login>@localhost -p 2233`
 You may copy files with scp in this way:
 `scp -P 2233 file <SuperMUC login>@localhost:~/path/`
-
-# Questions
-* What are the LDFLAGS?
-* Shall we use the job class "micro"?
