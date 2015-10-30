@@ -19,4 +19,4 @@ Check your user's queue: `flu`
 
 ## Definitions
 
-**Grind Time:**Grind time gives the time it takes to update a single zone for one iteration of the timestep loop
+**Grind Time:**  Grind time gives the time it takes to update a single zone for one iteration of the timestep loop
