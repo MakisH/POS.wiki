@@ -15,4 +15,8 @@ You may copy files with scp in this way:
 ## Running jobs
 Submit jobs: `llsubmit jobscript.ll`
 
-Check your user's queue: `llu`
+Check your user's queue: `flu`
+
+## Definitions
+
+**Grind Time:**Grind time gives the time it takes to update a single zone for one iteration of the timestep loop
