@@ -9,15 +9,25 @@
 
 ## Compiler flags
 ### Intel icc/icpc (v.15.0)
+* -xHost: generate instructions for the highest instruction set and processor available on the compilation host machine. (It looks like it does the same with the '-march="native"' in our case.)
 
-* -march="native": produce code for a specific CPU architecture. With march="native" produces code for the architecture of the current machine.
+* -unroll: perform loop urnolling with the default heuristics.
 
-* -xHost: use the optimizations (vectorization) available on the specific current CPU.
+* -ipo: enables interprocedural optimization between files, i.e. inline function expansion for calls to functions defined in separate files.
+
+In total, we see around 17+24+8+49+19 = 117 optimization flags in 5 categories (Optimization, Code generation, Interprocedural Optimization (IPO), Advanced Optimizations, Profile Guided Optimization (PGO)).
 
 Note: calling icc on a C++ code will invoke the icpc, as expected.
 
 ### GCC (v.4.9)
 (add info)
+
+## For both
+* -w: Hide all the warnings.
+
+* -I: Where to find the files to include. E.g. for "-I.", it uses the current directory. 
+
+* -march="native": produce code for a specific CPU architecture. With march="native" produces code for the architecture of the current machine.
 
 ## Pragma definition lookup
 [Source](https://software.intel.com/en-us/node/524491)
