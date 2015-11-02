@@ -23,8 +23,11 @@ In this example, using the restrict qualifier had the same effect. In the follow
          a[i] = a[i + k] * c;
      }
 Second, investigate the purpose of the following #pragma directives in Intel’s documentation:
-* #pragma simd
-* #pragma ivdep
+
+* #pragma sims: Enforces vectorisazation of loops 
+
+* #pragma iviep: overrides potential dependencies, but the compiler still performs a dependency analysis, and will not vectorize if it finds a proven dependency that would affect results.
+
 * #pragma loop_count
 * #pragma vector
 * #pragma inline
