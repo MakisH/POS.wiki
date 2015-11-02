@@ -41,29 +41,29 @@ Second, investigate the purpose of the following #pragma directives in Intel’s
 
 You can specify more than one pragma for a single loop; however, do not duplicate the pragma.
 
-* #pragma vector: The vector pragma indicates that the loop should be vectorized, if it is legal to do so, ignoring normal heuristic decisions about profitability. The vector pragma takes several argument keywords to specify the kind of loop vectorization required. These keywords are aligned, unaligned, always, temporal, and nontemporal. The compiler does not apply the vector pragma to nested loops, each nested loop needs a preceding pragma statement. Place the pragma before the loop control statement.
+* \#pragma vector: The vector pragma indicates that the loop should be vectorized, if it is legal to do so, ignoring normal heuristic decisions about profitability. The vector pragma takes several argument keywords to specify the kind of loop vectorization required. These keywords are aligned, unaligned, always, temporal, and nontemporal. The compiler does not apply the vector pragma to nested loops, each nested loop needs a preceding pragma statement. Place the pragma before the loop control statement.
 
-* #pragma inline: The inline pragma is a hint to the compiler that the user prefers that the calls in question be inlined, but expects the compiler not to inline them if its heuristics determine that the inlining would be overly aggressive and might slow down the compilation of the source code excessively, create too large of an executable, or degrade performance.
+* \#pragma inline: The inline pragma is a hint to the compiler that the user prefers that the calls in question be inlined, but expects the compiler not to inline them if its heuristics determine that the inlining would be overly aggressive and might slow down the compilation of the source code excessively, create too large of an executable, or degrade performance.
 
-* #pragma noinline: The noinline pragma indicates that the calls in question should not be inlined.
+* \#pragma noinline: The noinline pragma indicates that the calls in question should not be inlined.
 
-* #pragma forceinline:  The forceinline pragma indicates that the calls in question should be inlined whenever the compiler is capable of doing so.
+* \#pragma forceinline:  The forceinline pragma indicates that the calls in question should be inlined whenever the compiler is capable of doing so.
 
-* #pragma unroll:  The unroll[n] pragma tells the compiler how many times to unroll a counted loop.
+* \#pragma unroll:  The unroll[n] pragma tells the compiler how many times to unroll a counted loop.
 
-* #pragma nounroll: When unrolling a loop increases register pressure and code size it may be necessary to prevent unrolling of a loop. In such cases, use the nounroll pragma. The nounroll pragma instructs the compiler not to unroll a specified loop.
+* \#pragma nounroll: When unrolling a loop increases register pressure and code size it may be necessary to prevent unrolling of a loop. In such cases, use the nounroll pragma. The nounroll pragma instructs the compiler not to unroll a specified loop.
 
-* #pragma unroll_and_jam:  The unroll_and_jam pragma partially unrolls one or more loops higher in the nest than the innermost loop and fuses/jams the resulting loops back together. This transformation allows more reuses in the loop.
+* \#pragma unroll_and_jam:  The unroll_and_jam pragma partially unrolls one or more loops higher in the nest than the innermost loop and fuses/jams the resulting loops back together. This transformation allows more reuses in the loop.
 
 This pragma is not effective on innermost loops. Ensure that the immediately following loop is not the innermost loop after compiler-initiated interchanges are completed.
 
 Specifying this pragma is a hint to the compiler that the unroll and jam sequence is legal and profitable. The compiler enables this transformation whenever possible.
 
-* #pragma no fusion:  The nofusion pragma lets you fine tune your program on a loop-by-loop basis. This pragma should be placed immediately before the loop that should not be fused.
+* \#pragma no fusion:  The nofusion pragma lets you fine tune your program on a loop-by-loop basis. This pragma should be placed immediately before the loop that should not be fused.
 
-* #pragma distribute_point:  The distribute_point pragma is used to suggest to the compiler to split large loops into smaller ones; this is particularly useful in cases where optimizations like vectorization cannot take place due to excessive register usage.
+* \#pragma distribute_point:  The distribute_point pragma is used to suggest to the compiler to split large loops into smaller ones; this is particularly useful in cases where optimizations like vectorization cannot take place due to excessive register usage.
 
 The following rules apply to this pragma:
-**When the pragma is placed inside a loop, the compiler distributes the loop at that point. All loop-carried dependencies are ignored.
-**When inside the loop, pragmas cannot be placed within an if statement.
-**When the pragma is placed outside the loop, the compiler distributes the loop based on an internal heuristic. The compiler determines where to distribute the loops and observes data dependency. If the pragmas are placed inside the loop, the compiler supports multiple instances of the pragma.
+*When the pragma is placed inside a loop, the compiler distributes the loop at that point. All loop-carried dependencies are ignored.
+*When inside the loop, pragmas cannot be placed within an if statement.
+*When the pragma is placed outside the loop, the compiler distributes the loop based on an internal heuristic. The compiler determines where to distribute the loops and observes data dependency. If the pragmas are placed inside the loop, the compiler supports multiple instances of the pragma.
