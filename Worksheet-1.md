@@ -1,11 +1,21 @@
 # Worksheet 1
 
-## Definitions:
+## Definitions
 
 **Grind Time:**  Grind time gives the time it takes to update a single zone for one iteration of the tilmestep loop
 
 
 **FOM:** is a quantity used to characterize the performance of a device relative to it's alternatives(Figure of merit)-->  best metric.  See:  https://asc.llnl.gov/CORAL-benchmarks/Summaries/LULESH_Summary_v1.pdf
+
+## Compiler flags
+# Intel icc/icpc (v.15.0)
+
+* -march="native": produce code for a specific CPU architecture. With march="native" produces code for the architecture of the current machine.
+
+* -xHost: use the optimizations (vectorization) available on the specific current CPU.
+
+# GCC (v.4.9)
+(add info)
 
 ## Pragma definition lookup
 [Source](https://software.intel.com/en-us/node/524491)
