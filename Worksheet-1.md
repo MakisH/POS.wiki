@@ -29,6 +29,8 @@ In this example, using the restrict qualifier had the same effect. In the follow
        for (int i = 0; i < m; i++)
          a[i] = a[i + k] * c;
      }
+
+
 Second, investigate the purpose of the following #pragma directives in Intel’s documentation:
 
 * #pragma sims: Enforces vectorisazation of loops 
