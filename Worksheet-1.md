@@ -33,11 +33,11 @@ In this example, using the restrict qualifier had the same effect. In the follow
 
 Second, investigate the purpose of the following #pragma directives in Intel’s documentation:
 
-* #pragma sims: Enforces vectorisazation of loops 
+* \#pragma sims: Enforces vectorisazation of loops 
 
-* #pragma iviep: overrides potential dependencies, but the compiler still performs a dependency analysis, and will not vectorize if it finds a proven dependency that would affect results.
+* \#pragma iviep: overrides potential dependencies, but the compiler still performs a dependency analysis, and will not vectorize if it finds a proven dependency that would affect results.
 
-* #pragma loop_count: The loop_count pragma specifies the minimum, maximum, or average number of iterations for a for loop. In addition, a list of commonly occurring values can be specified to help the compiler generate multiple versions and perform complete unrolling.
+* \#pragma loop_count: The loop_count pragma specifies the minimum, maximum, or average number of iterations for a for loop. In addition, a list of commonly occurring values can be specified to help the compiler generate multiple versions and perform complete unrolling.
 
 You can specify more than one pragma for a single loop; however, do not duplicate the pragma.
 
