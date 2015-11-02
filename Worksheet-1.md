@@ -14,6 +14,8 @@
 
 * -xHost: use the optimizations (vectorization) available on the specific current CPU.
 
+Note: calling icc on a C++ code will invoke the icpc, as expected.
+
 ### GCC (v.4.9)
 (add info)
 
