@@ -17,9 +17,3 @@ Submit jobs: `llsubmit jobscript.ll`
 
 Check your user's queue: `flu`
 
-## Definitions
-
-**Grind Time:**  Grind time gives the time it takes to update a single zone for one iteration of the tilmestep loop
-
-
-**FOM:** is a quantity used to characterize the performance of a device relative to it's alternatives(Figure of merit)-->  best metric.  See:  https://asc.llnl.gov/CORAL-benchmarks/Summaries/LULESH_Summary_v1.pdf
