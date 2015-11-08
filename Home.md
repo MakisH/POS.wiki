@@ -12,6 +12,10 @@ You may copy files with scp in this way:
 
 `scp -P 2233 file <SuperMUC login>@localhost:~/path/`
 
+Use the -r flag for recursively copying directories:
+
+`scp -r -P 2233 file <SuperMUC login>@localhost:~/path/`
+
 ## Running jobs
 Submit jobs: `llsubmit jobscript.ll`
 
