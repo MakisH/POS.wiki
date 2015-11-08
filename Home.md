@@ -15,5 +15,5 @@ You may copy files with scp in this way:
 ## Running jobs
 Submit jobs: `llsubmit jobscript.ll`
 
-Check your user's queue: `flu`
+Check your user's queue: `llu`
 
