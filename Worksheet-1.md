@@ -22,7 +22,7 @@ Note: calling icc on a C++ code will invoke the icpc, as expected.
 ### GCC (v.4.9)
 (add info)
 
-## For both
+### For both
 * -w: Hide all the warnings.
 
 * -I: Where to find the files to include. E.g. for "-I.", it uses the current directory. 
@@ -30,10 +30,11 @@ Note: calling icc on a C++ code will invoke the icpc, as expected.
 * -march="native": produce code for a specific CPU architecture. With march="native" produces code for the architecture of the current machine.
 
 ## Pragma definition lookup
-[Source](https://software.intel.com/en-us/node/524491)
+### GCC
+* #pragma GCC optimize: The optimize attribute is used to specify that a function is to be compiled with different optimization options than specified on the command line. Arguments can either be numbers or strings. Numbers are assumed to be an optimization level. Strings that begin with O are assumed to be an optimization option, while other options are assumed to be used with a -f prefix. You can also use the ‘#pragma GCC optimize’ pragma to set the optimization options that affect more than one function.
+This can be used for instance to have frequently-executed functions compiled with more aggressive optimization options that produce faster and larger code, while other functions can be compiled with less aggressive options. [Source1](https://gcc.gnu.org/onlinedocs/gcc/Common-Function-Attributes.html) [Source2](https://gcc.gnu.org/onlinedocs/gcc/Function-Specific-Option-Pragmas.html)
 
-* #pragma GCC optimize: This pragma allows you to set global optimization options for functions defined later in the source file. One or more strings can be specified. Each function that is defined after this point is as if attribute((optimize("STRING"))) was specified for that function. The parenthesis around the options is optional. See Function Attributes, for more information about the optimize attribute and the attribute syntax.
-* #pragma GCC ivdep:   With this pragma, the programmer asserts that there are no loop-carried dependencies which would prevent consecutive iterations of the following loop from executing concurrently with SIMD (single instruction multiple data) instructions.
+* #pragma GCC ivdep:   With this pragma, the programmer asserts that there are no loop-carried dependencies which would prevent consecutive iterations of the following loop from executing concurrently with SIMD (single instruction multiple data) instructions. [Source](https://gcc.gnu.org/onlinedocs/gcc/Loop-Specific-Pragmas.html)
 
 For example, the compiler can only unconditionally vectorize the following loop with the pragma:
 
@@ -53,7 +54,8 @@ In this example, using the restrict qualifier had the same effect. In the follow
          a[i] = a[i + k] * c;
      }
 
-
+### Intel
+[Source](https://software.intel.com/en-us/node/524491)
 Second, investigate the purpose of the following #pragma directives in Intel’s documentation:
 
 * \#pragma simd: Enforces vectorisazation of loops 
