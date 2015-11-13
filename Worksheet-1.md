@@ -56,7 +56,7 @@ In this example, using the restrict qualifier had the same effect. In the follow
 
 Second, investigate the purpose of the following #pragma directives in Intel’s documentation:
 
-* \#pragma sims: Enforces vectorisazation of loops 
+* \#pragma simd: Enforces vectorisazation of loops 
 
 * \#pragma iviep: overrides potential dependencies, but the compiler still performs a dependency analysis, and will not vectorize if it finds a proven dependency that would affect results.
 
