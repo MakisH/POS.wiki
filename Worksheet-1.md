@@ -32,10 +32,10 @@ Note: calling icc on a C++ code will invoke the icpc, as expected.
 ## Pragma definition lookup
 ### GCC
 
-* #pragma GCC optimize: The optimize attribute is used to specify that a function is to be compiled with different optimization options than specified on the command line. Arguments can either be numbers or strings. Numbers are assumed to be an optimization level. Strings that begin with O are assumed to be an optimization option, while other options are assumed to be used with a -f prefix. You can also use the ‘#pragma GCC optimize’ pragma to set the optimization options that affect more than one function.
+* \#pragma GCC optimize: The optimize attribute is used to specify that a function is to be compiled with different optimization options than specified on the command line. Arguments can either be numbers or strings. Numbers are assumed to be an optimization level. Strings that begin with O are assumed to be an optimization option, while other options are assumed to be used with a -f prefix. You can also use the ‘#pragma GCC optimize’ pragma to set the optimization options that affect more than one function.
 This can be used for instance to have frequently-executed functions compiled with more aggressive optimization options that produce faster and larger code, while other functions can be compiled with less aggressive options. [Source1](https://gcc.gnu.org/onlinedocs/gcc/Common-Function-Attributes.html) [Source2](https://gcc.gnu.org/onlinedocs/gcc/Function-Specific-Option-Pragmas.html)
 
-* #pragma GCC ivdep:   With this pragma, the programmer asserts that there are no loop-carried dependencies which would prevent consecutive iterations of the following loop from executing concurrently with SIMD (single instruction multiple data) instructions. [Source](https://gcc.gnu.org/onlinedocs/gcc/Loop-Specific-Pragmas.html)
+* \#pragma GCC ivdep:   With this pragma, the programmer asserts that there are no loop-carried dependencies which would prevent consecutive iterations of the following loop from executing concurrently with SIMD (single instruction multiple data) instructions. [Source](https://gcc.gnu.org/onlinedocs/gcc/Loop-Specific-Pragmas.html)
 
 For example, the compiler can only unconditionally vectorize the following loop with the pragma:
 
