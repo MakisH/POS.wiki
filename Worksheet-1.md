@@ -5,7 +5,7 @@
 **Grind Time:**  Grind time gives the time it takes to update a single zone for one iteration of the tilmestep loop
 
 
-**FOM:** is a quantity used to characterize the performance of a device relative to it's alternatives(Figure of merit)-->  best metric.  See:  https://asc.llnl.gov/CORAL-benchmarks/Summaries/LULESH_Summary_v1.pdf
+**FOM:** is a quantity used to characterize the performance of a device relative to it's alternatives(Figure of merit)-->  best metric.  [LULESH documentation](https://asc.llnl.gov/CORAL-benchmarks/Summaries/LULESH_Summary_v1.pdf)
 
 ## Compiler flags
 ### Intel icc/icpc (v.15.0)
